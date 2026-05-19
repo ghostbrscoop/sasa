@@ -1,0 +1,23 @@
+Commit ID: 36d375cfcb3369e86e6d66fdaea68ab4db2966c2
+Mensagem: nao pode
+Arquivos:
+Nome                           | Tamanho    | Modificado em
+------------------------------------------------------------
+compiladorpythonparaexescreenshot1.ico |   107.95 KB | 2026-05-18 22:07:10
+compiladorpythonparaexescreenshot1.png |    15.94 KB | 2026-05-18 18:06:49
+Curso Wolli.pbix               |    78.59 KB | 2025-11-26 14:13:50
+lista_jogos.txt                |     1.21 KB | 2026-05-15 16:32:31
+os - Copia.py                  |     4.46 KB | 2026-05-18 22:26:01
+os.py                          |     9.17 KB | 2026-05-18 23:32:09
+Peso total: 0.21 MB
+Data/Hora: 2026-05-18 23:35:12
+----------------------------------------
+Commit ID: ba85738122b08475c45ea9de0fdefab84adf6d94
+Mensagem: novidade
+Arquivos:
+Nome                           | Tamanho    | Modificado em
+------------------------------------------------------------
+AAA.py                         |    10.63 KB | 2026-05-15 16:32:01
+Peso total: 0.01 MB
+Data/Hora: 2026-05-18 23:37:00
+----------------------------------------
